@@ -1,0 +1,10 @@
+# Standard .gitignore
+
+.git
+.idea
+*.iml
+target/
+node_modules/
+dist/
+.DS_Store
+.vscode/
